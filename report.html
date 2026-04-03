@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>49ers Team Comparison Report</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Comparison Report</p>
+          <h1>49ers play comparison</h1>
+          <p class="lede" id="hero-lede"></p>
+          <div class="chips">
+            <span>Analysis date: April 2, 2026</span>
+            <span>Comparison window: 2025 regular season</span>
+            <span>Goal: compare structure, plays, and adaptations</span>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <p class="section-label">Comparison</p>
+          <label class="select-label" for="comparison-select">Choose a team</label>
+          <select id="comparison-select" class="comparison-select" aria-label="Select a comparison team"></select>
+          <h2 id="hero-title"></h2>
+          <p id="hero-summary"></p>
+        </aside>
+      </section>
+
+      <section class="panel" id="player-panel">
+        <div class="section-head">
+          <div>
+            <p class="section-label">49ers Player Stats</p>
+            <h2>2025 season player snapshot</h2>
+          </div>
+        </div>
+        <div class="panel-intro">
+          This default view is meant to ground the comparison in the 49ers' own
+          roster first. It highlights the core contributors whose availability,
+          efficiency, and role fit shape what the team should borrow from other
+          teams.
+        </div>
+        <div class="player-grid" id="player-grid"></div>
+      </section>
+
+      <div id="comparison-panels">
+      <section class="panel">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Scoreboard</p>
+            <h2>49ers vs selected team</h2>
+          </div>
+        </div>
+        <div class="panel-intro" id="scoreboard-intro"></div>
+        <div class="grid two">
+          <article class="team-card forty-niners">
+            <h3>San Francisco 49ers</h3>
+            <p class="team-subtitle">2025 regular season</p>
+            <ul class="stat-list" id="forty-niners-stats"></ul>
+          </article>
+          <article class="team-card compare-team" id="compare-team-card">
+            <h3 id="compare-team-name"></h3>
+            <p class="team-subtitle" id="compare-team-subtitle"></p>
+            <ul class="stat-list" id="compare-team-stats"></ul>
+          </article>
+        </div>
+        <div class="summary-band" id="summary-band"></div>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Proper Analysis</p>
+            <h2>How the selected team compares in play style</h2>
+          </div>
+        </div>
+        <div class="panel-intro" id="analysis-intro"></div>
+        <div class="grid analysis-grid" id="analysis-grid"></div>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Play Comparison</p>
+            <h2>What the 49ers can adapt</h2>
+          </div>
+        </div>
+        <div class="panel-intro" id="concepts-intro"></div>
+        <div class="grid concepts-grid" id="concepts-grid"></div>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Action Plan</p>
+            <h2>What to prioritize next</h2>
+          </div>
+        </div>
+        <div class="panel-intro" id="actions-intro"></div>
+        <div class="grid three" id="action-grid"></div>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Poach</p>
+            <h2>Who the 49ers should target from this team</h2>
+          </div>
+        </div>
+        <div class="panel-intro" id="poach-intro"></div>
+        <div class="poach-grid" id="poach-grid"></div>
+      </section>
+
+      <section class="panel sources">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Sources</p>
+            <h2>Reference links</h2>
+          </div>
+        </div>
+        <ul class="source-list" id="source-list"></ul>
+      </section>
+      </div>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
