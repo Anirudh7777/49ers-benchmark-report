@@ -4,7 +4,7 @@ This report now starts by showing 49ers player season stats and only shows the t
 
 ## Open the report
 
-- Direct file: `/Users/anirudhchaganty/Documents/Playground/49ers-benchmark-report/report.html`
+- Direct file: open `report.html` in a browser.
 - Or serve the folder locally and open the report in a browser.
 
 ## Files
